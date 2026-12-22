@@ -1,67 +1,71 @@
-<h1 align="center">Merhaba, ben Mert 👋</h1>
+<p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
-<p align="center">Web uygulamaları, tarayıcı oyunları ve masaüstü araçları geliştiriyorum.</p>
+<h1 align="center">Hi, I'm Mert 👋</h1>
+
+<p align="center">I build web apps, browser games and desktop tools.</p>
+
+<p align="center">📫 <a href="mailto:mert@teamvial.com">mert@teamvial.com</a></p>
 
 <br>
 
-<a href="https://vial.social"><img src="gorseller/vial.webp" alt="vial.social: flox profil sayfası" width="100%"></a>
+<a href="https://vial.social"><img src="gorseller/en/vial.webp" alt="vial.social: the flox profile page" width="100%"></a>
 
 ### [vial.social](https://vial.social)
 
-Oyuncu profilini, takımını ve oyun araçlarını tek yerde buluşturan topluluk platformu. Açık beta.<br>
+A community platform that brings your player profile, team and gaming tools together. In open beta.<br>
 <sub>JavaScript · Vite · Supabase · Tauri</sub>
 
 <br>
 
-<a href="https://tik-tok-rp-web-gzl9.vercel.app"><img src="gorseller/repick.webp" alt="Repick: bu repost kimin?" width="100%"></a>
+<a href="https://tik-tok-rp-web-gzl9.vercel.app"><img src="gorseller/en/repick.webp" alt="Repick: whose repost?" width="100%"></a>
 
 ### [Repick](https://tik-tok-rp-web-gzl9.vercel.app)
 
-TikTok repostunu kimin paylaştığını arkadaşlarınla tahmin ettiğin çok oyunculu oyun. Oda kur, kodu paylaş, videoyu izle ve tahmin et.<br>
-<sub>Next.js · TypeScript · Supabase Realtime</sub>
+A multiplayer game where you and your friends guess who shared each TikTok repost. Create a room, share the code, watch the video and guess.<br>
+<sub>Next.js · TypeScript · Supabase Realtime · Turkish UI</sub>
 
 <br>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="gorseller/veilwood.webp" alt="Veilwood: maskeli orman karakterleri" width="100%">
+      <img src="gorseller/en/veilwood.webp" alt="Veilwood: masked forest characters" width="100%">
       <h3>Veilwood</h3>
-      <p>Büyülü bir ormanda geçen, 4–16 kişilik sosyal çıkarım oyunu. Tarayıcıda oynanır.</p>
-      <p><sub>React · Phaser · TypeScript · Supabase</sub></p>
+      <p>A social deduction game for 4–16 players, set in an enchanted forest. Plays in the browser.</p>
+      <p><sub>React · Phaser · TypeScript · Supabase · Turkish UI</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="gorseller/gambit.webp" alt="Gambit: satranç tahtası ve hamle analizi" width="100%">
+      <img src="gorseller/en/gambit.webp" alt="Gambit: chessboard and move analysis" width="100%">
       <h3>Gambit</h3>
-      <p>Lichess maçlarını Stockfish ile inceleyen ve oyuncu profilini çıkaran satranç koçu.</p>
-      <p><sub>Next.js · Stockfish WASM · IndexedDB</sub></p>
+      <p>A chess coach that reviews your Lichess games with Stockfish and builds your player profile.</p>
+      <p><sub>Next.js · Stockfish WASM · IndexedDB · Turkish UI</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="gorseller/novera.webp" alt="Novera: telefon ve bilgisayar görünümü" width="100%">
+      <img src="gorseller/en/novera.webp" alt="Novera: phone and desktop views" width="100%">
       <h3>Novera</h3>
-      <p>Dersleri, görevleri, notları ve günün özetini tek ekranda toplayan kişisel asistan.</p>
-      <p><sub>Next.js · Tailwind CSS · Supabase</sub></p>
+      <p>A personal assistant that brings your classes, tasks, notes and daily summary together on one screen.</p>
+      <p><sub>Next.js · Tailwind CSS · Supabase · Turkish UI</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mertflx/taulu"><img src="gorseller/taulu.webp" alt="Taulu: 3B salon ve ev bilgileri" width="100%"></a>
+      <a href="https://github.com/mertflx/taulu"><img src="gorseller/en/taulu.webp" alt="Taulu: 3D living room and home status" width="100%"></a>
       <h3><a href="https://github.com/mertflx/taulu">Taulu</a></h3>
-      <p>Televizyonu ev paneline, şarkı sözü ekranına ve dijital tabloya dönüştüren Android TV uygulaması.</p>
-      <p><sub>Java · Android TV · WebView</sub></p>
+      <p>An Android TV app that turns your television into a home dashboard, a lyrics screen and a digital picture frame.</p>
+      <p><sub>Java · Android TV · WebView · Turkish UI</sub></p>
     </td>
   </tr>
 </table>
 
 <br>
 
-<img src="gorseller/wurge.webp" alt="Wurge: Windows temizleyicisinin genel bakış ekranı" width="100%">
+<img src="gorseller/en/wurge.webp" alt="Wurge: overview screen of the Windows cleaner" width="100%">
 
 ### Wurge
 
-Önbellek ve gereksiz dosyaları bulan Windows temizleyicisi. [Purge](https://github.com/jithin-sabu/purge-app)'ün Windows sürümü.<br>
-<sub>C# · Windows</sub>
+A Windows cleaner that finds caches and junk files. The Windows version of [Purge](https://github.com/jithin-sabu/purge-app).<br>
+<sub>C# · Windows · English and Turkish</sub>
 
 <br>
 
-<p align="center"><sub>Görseller tanıtım amaçlıdır; vial.social profili dışındaki kişiler ve kayıtlar örnektir.</sub></p>
+<p align="center"><sub>Images are promotional. People and records shown are samples, except for the vial.social profile.</sub></p>
