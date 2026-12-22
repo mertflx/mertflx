@@ -13,7 +13,7 @@ Oyuncu profilini, takımını ve oyun araçlarını tek yerde buluşturan toplul
 
 <br>
 
-<a href="https://tik-tok-rp-web-gzl9.vercel.app"><img src="gorseller/repick.webp" alt="Repick: bunu kim repost etti?" width="100%"></a>
+<a href="https://tik-tok-rp-web-gzl9.vercel.app"><img src="gorseller/repick.webp" alt="Repick: bu repost kimin?" width="100%"></a>
 
 ### [Repick](https://tik-tok-rp-web-gzl9.vercel.app)
 
