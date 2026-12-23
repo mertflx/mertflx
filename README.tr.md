@@ -17,12 +17,21 @@ Oyuncu profilini, takımını ve oyun araçlarını tek yerde buluşturan toplul
 
 <br>
 
-<a href="https://tik-tok-rp-web-gzl9.vercel.app"><img src="gorseller/repick.webp" alt="Repick: bu repost kimin?" width="100%"></a>
+<a href="https://repicgame.com.tr"><img src="gorseller/repick.webp" alt="Repick: bu repost kimin?" width="100%"></a>
 
-### [Repick](https://tik-tok-rp-web-gzl9.vercel.app)
+### [Repick](https://repicgame.com.tr)
 
 TikTok repostunu kimin paylaştığını arkadaşlarınla tahmin ettiğin çok oyunculu oyun. Oda kur, kodu paylaş, videoyu izle ve tahmin et.<br>
 <sub>Next.js · TypeScript · Supabase Realtime</sub>
+
+<br>
+
+<a href="https://github.com/mertflx/Wurge"><img src="gorseller/wurge.webp" alt="Wurge: Windows temizleyicisinin genel bakış ekranı" width="100%"></a>
+
+### [Wurge](https://github.com/mertflx/Wurge)
+
+Önbellek ve gereksiz dosyaları bulan Windows temizleyicisi. [Purge](https://github.com/jithin-sabu/purge-app)'ün Windows sürümü.<br>
+<sub>C# · Windows</sub>
 
 <br>
 
@@ -43,8 +52,8 @@ TikTok repostunu kimin paylaştığını arkadaşlarınla tahmin ettiğin çok o
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="gorseller/novera.webp" alt="Novera: telefon ve bilgisayar görünümü" width="100%">
-      <h3>Novera</h3>
+      <a href="https://github.com/mertflx/novera-app"><img src="gorseller/novera.webp" alt="Novera: telefon ve bilgisayar görünümü" width="100%"></a>
+      <h3><a href="https://github.com/mertflx/novera-app">Novera</a></h3>
       <p>Dersleri, görevleri, notları ve günün özetini tek ekranda toplayan kişisel asistan.</p>
       <p><sub>Next.js · Tailwind CSS · Supabase</sub></p>
     </td>
@@ -56,15 +65,6 @@ TikTok repostunu kimin paylaştığını arkadaşlarınla tahmin ettiğin çok o
     </td>
   </tr>
 </table>
-
-<br>
-
-<img src="gorseller/wurge.webp" alt="Wurge: Windows temizleyicisinin genel bakış ekranı" width="100%">
-
-### Wurge
-
-Önbellek ve gereksiz dosyaları bulan Windows temizleyicisi. [Purge](https://github.com/jithin-sabu/purge-app)'ün Windows sürümü.<br>
-<sub>C# · Windows</sub>
 
 <br>
 

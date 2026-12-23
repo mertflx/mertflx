@@ -17,12 +17,21 @@ A community platform that brings your player profile, team and gaming tools toge
 
 <br>
 
-<a href="https://tik-tok-rp-web-gzl9.vercel.app"><img src="gorseller/en/repick.webp" alt="Repick: whose repost?" width="100%"></a>
+<a href="https://repicgame.com.tr"><img src="gorseller/en/repick.webp" alt="Repick: whose repost?" width="100%"></a>
 
-### [Repick](https://tik-tok-rp-web-gzl9.vercel.app)
+### [Repick](https://repicgame.com.tr)
 
 A multiplayer game where you and your friends guess who shared each TikTok repost. Create a room, share the code, watch the video and guess.<br>
 <sub>Next.js · TypeScript · Supabase Realtime · Turkish UI</sub>
+
+<br>
+
+<a href="https://github.com/mertflx/Wurge"><img src="gorseller/en/wurge.webp" alt="Wurge: overview screen of the Windows cleaner" width="100%"></a>
+
+### [Wurge](https://github.com/mertflx/Wurge)
+
+A Windows cleaner that finds caches and junk files. The Windows version of [Purge](https://github.com/jithin-sabu/purge-app).<br>
+<sub>C# · Windows · English and Turkish</sub>
 
 <br>
 
@@ -43,8 +52,8 @@ A multiplayer game where you and your friends guess who shared each TikTok repos
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="gorseller/en/novera.webp" alt="Novera: phone and desktop views" width="100%">
-      <h3>Novera</h3>
+      <a href="https://github.com/mertflx/novera-app"><img src="gorseller/en/novera.webp" alt="Novera: phone and desktop views" width="100%"></a>
+      <h3><a href="https://github.com/mertflx/novera-app">Novera</a></h3>
       <p>A personal assistant that brings your classes, tasks, notes and daily summary together on one screen.</p>
       <p><sub>Next.js · Tailwind CSS · Supabase · Turkish UI</sub></p>
     </td>
@@ -56,15 +65,6 @@ A multiplayer game where you and your friends guess who shared each TikTok repos
     </td>
   </tr>
 </table>
-
-<br>
-
-<img src="gorseller/en/wurge.webp" alt="Wurge: overview screen of the Windows cleaner" width="100%">
-
-### Wurge
-
-A Windows cleaner that finds caches and junk files. The Windows version of [Purge](https://github.com/jithin-sabu/purge-app).<br>
-<sub>C# · Windows · English and Turkish</sub>
 
 <br>
 
