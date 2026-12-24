@@ -68,4 +68,4 @@ A Windows cleaner that finds caches and junk files. The Windows version of [Purg
 
 <br>
 
-<p align="center"><sub>Images are promotional. People and records shown are samples, except for the vial.social profile.</sub></p>
+<p align="center"><sub>Animations are promotional. People and records shown are samples, except for the vial.social profile.</sub></p>
