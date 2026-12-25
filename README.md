@@ -35,6 +35,15 @@ A Windows cleaner that finds caches and junk files. The Windows version of [Purg
 
 <br>
 
+<img src="gorseller/en/flox-island.webp" alt="Flox Island: the notch opens into a music player and system view" width="100%">
+
+### Flox Island
+
+Turns the MacBook notch into a live island for music, notes, clipboard, timer, files and system status.<br>
+<sub>Swift · SwiftUI · macOS 14+ · Turkish UI</sub>
+
+<br>
+
 <table>
   <tr>
     <td width="50%" valign="top">

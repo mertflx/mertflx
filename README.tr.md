@@ -35,6 +35,15 @@ TikTok repostunu kimin paylaştığını arkadaşlarınla tahmin ettiğin çok o
 
 <br>
 
+<img src="gorseller/flox-island.webp" alt="Flox Island: çentikten açılan müzik oynatıcı ve sistem ekranı" width="100%">
+
+### Flox Island
+
+MacBook çentiğini müzik, notlar, pano, zamanlayıcı, dosyalar ve sistem durumu için canlı bir adaya çevirir.<br>
+<sub>Swift · SwiftUI · macOS 14+</sub>
+
+<br>
+
 <table>
   <tr>
     <td width="50%" valign="top">
