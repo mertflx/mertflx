@@ -1,12 +1,20 @@
 <p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
-<h1 align="center">Hi, I'm Mert 👋</h1>
+<p align="center"><img src="gorseller/profile/banner.svg" alt="Mert Kaya — Product Developer" width="100%"></p>
 
 <p align="center">I build web apps, browser games and desktop tools.</p>
 
-<p align="center">📫 <a href="mailto:mert@teamvial.com">mert@teamvial.com</a></p>
+<p align="center"><a href="https://vial.social">vial.social</a> · <a href="mailto:mert@teamvial.com">mert@teamvial.com</a></p>
 
-<br>
+### Currently building
+
+**[Vial](https://vial.social)** · Open beta — player profiles, game settings, gear discovery and gaming tools.
+
+### Tech stack
+
+<p><img src="gorseller/profile/stack.svg" alt="TypeScript, JavaScript, Next.js, Supabase, Swift, C#, Java, React" width="100%"></p>
+
+## Selected projects
 
 <a href="https://vial.social"><img src="gorseller/en/vial.webp" alt="vial.social: the flox profile page" width="100%"></a>
 
@@ -78,3 +86,16 @@ Turns the MacBook notch into a live island for music, notes, clipboard, timer, f
 <br>
 
 <p align="center"><sub>Animations are promotional. People and records shown are samples, except for the vial.social profile.</sub></p>
+
+## GitHub activity
+
+<p align="center"><a href="https://github.com/mertflx#js-contribution-activity"><img src="https://streak-stats.demolab.com?user=mertflx&amp;theme=github-dark-blue&amp;hide_border=true&amp;stroke=6579BB&amp;ring=819CFF&amp;fire=819CFF" alt="Public GitHub contributions" width="495"></a></p>
+
+| Open source | Main language | Last commit |
+| :--- | :--- | :--- |
+| [Novera](https://github.com/mertflx/novera-app) | ![Main language](https://img.shields.io/github/languages/top/mertflx/novera-app?style=flat-square&color=6579BB) | ![Last commit](https://img.shields.io/github/last-commit/mertflx/novera-app?style=flat-square&label=%20&color=6579BB) |
+| [Flox Island](https://github.com/mertflx/FloxIsland) | ![Main language](https://img.shields.io/github/languages/top/mertflx/FloxIsland?style=flat-square&color=6579BB) | ![Last commit](https://img.shields.io/github/last-commit/mertflx/FloxIsland?style=flat-square&label=%20&color=6579BB) |
+| [Wurge](https://github.com/mertflx/Wurge) | ![Main language](https://img.shields.io/github/languages/top/mertflx/Wurge?style=flat-square&color=6579BB) | ![Last commit](https://img.shields.io/github/last-commit/mertflx/Wurge?style=flat-square&label=%20&color=6579BB) |
+| [Taulu](https://github.com/mertflx/taulu) | ![Main language](https://img.shields.io/github/languages/top/mertflx/taulu?style=flat-square&color=6579BB) | ![Last commit](https://img.shields.io/github/last-commit/mertflx/taulu?style=flat-square&label=%20&color=6579BB) |
+
+<sub>Statistics update automatically from public GitHub data.</sub>
