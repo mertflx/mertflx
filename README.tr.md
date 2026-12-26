@@ -1,8 +1,8 @@
 <p align="right"><a href="README.md">English</a> · <b>Türkçe</b></p>
 
-<p align="center">Web uygulamaları, tarayıcı oyunları ve masaüstü araçları geliştiriyorum.</p>
+<p align="left">Web uygulamaları, tarayıcı oyunları ve masaüstü araçları geliştiriyorum.</p>
 
-<p align="center"><a href="https://vial.social">vial.social</a> · <a href="mailto:mert@teamvial.com">mert@teamvial.com</a></p>
+<p align="left"><a href="https://vial.social">vial.social</a> · <a href="mailto:mert@teamvial.com">mert@teamvial.com</a></p>
 
 ### Şu anda geliştiriyorum
 
