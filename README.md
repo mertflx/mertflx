@@ -1,8 +1,8 @@
 <p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
-<p align="center">I build web apps, browser games and desktop tools.</p>
+<p align="left">I build web apps, browser games and desktop tools.</p>
 
-<p align="center"><a href="https://vial.social">vial.social</a> · <a href="mailto:mert@teamvial.com">mert@teamvial.com</a></p>
+<p align="left"><a href="https://vial.social">vial.social</a> · <a href="mailto:mert@teamvial.com">mert@teamvial.com</a></p>
 
 ### Currently building
 
