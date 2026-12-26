@@ -1,7 +1,5 @@
 <p align="right"><a href="README.md">English</a> · <b>Türkçe</b></p>
 
-<p align="center"><img src="gorseller/profile/banner.svg" alt="Mert Kaya — Product Developer" width="100%"></p>
-
 <p align="center">Web uygulamaları, tarayıcı oyunları ve masaüstü araçları geliştiriyorum.</p>
 
 <p align="center"><a href="https://vial.social">vial.social</a> · <a href="mailto:mert@teamvial.com">mert@teamvial.com</a></p>
@@ -9,10 +7,6 @@
 ### Şu anda geliştiriyorum
 
 **[Vial](https://vial.social)** · Açık beta — oyuncu profilleri, oyun ayarları, ekipman keşfi ve oyuncu araçları.
-
-### Teknolojiler
-
-<p><img src="gorseller/profile/stack.svg" alt="TypeScript, JavaScript, Next.js, Supabase, Swift, C#, Java, React" width="100%"></p>
 
 ## Projeler
 
