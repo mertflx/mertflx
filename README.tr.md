@@ -28,6 +28,15 @@ TikTok repostunu kimin paylaştığını arkadaşlarınla tahmin ettiğin çok o
 
 <br>
 
+<a href="https://github.com/mertflx/Vizor"><img src="gorseller/vizor.webp" alt="Vizör: alanı seç, işaretle, kişisel bilgileri gizle ve metni kopyala" width="100%"></a>
+
+### [Vizör](https://github.com/mertflx/Vizor)
+
+Monitörler arasında yakalayan, işaretleyen, kişisel bilgileri bulup gizleyen ve metni okuyan ekran görüntüsü aracı. Tek küçük dosya.<br>
+<sub>Rust · Windows</sub>
+
+<br>
+
 <a href="https://github.com/mertflx/Wurge"><img src="gorseller/wurge.webp" alt="Wurge: Windows temizleyicisinin genel bakış ekranı" width="100%"></a>
 
 ### [Wurge](https://github.com/mertflx/Wurge)
@@ -89,6 +98,7 @@ MacBook çentiğini müzik, notlar, pano, zamanlayıcı, dosyalar ve sistem duru
 | :--- | :--- | :--- |
 | [Novera](https://github.com/mertflx/novera-app) | ![Ana dil](https://img.shields.io/github/languages/top/mertflx/novera-app?style=flat-square&color=6579BB) | ![Son commit](https://img.shields.io/github/last-commit/mertflx/novera-app?style=flat-square&label=%20&color=6579BB) |
 | [Flox Island](https://github.com/mertflx/FloxIsland) | ![Ana dil](https://img.shields.io/github/languages/top/mertflx/FloxIsland?style=flat-square&color=6579BB) | ![Son commit](https://img.shields.io/github/last-commit/mertflx/FloxIsland?style=flat-square&label=%20&color=6579BB) |
+| [Vizör](https://github.com/mertflx/Vizor) | ![Ana dil](https://img.shields.io/github/languages/top/mertflx/Vizor?style=flat-square&color=6579BB) | ![Son commit](https://img.shields.io/github/last-commit/mertflx/Vizor?style=flat-square&label=%20&color=6579BB) |
 | [Wurge](https://github.com/mertflx/Wurge) | ![Ana dil](https://img.shields.io/github/languages/top/mertflx/Wurge?style=flat-square&color=6579BB) | ![Son commit](https://img.shields.io/github/last-commit/mertflx/Wurge?style=flat-square&label=%20&color=6579BB) |
 | [Taulu](https://github.com/mertflx/taulu) | ![Ana dil](https://img.shields.io/github/languages/top/mertflx/taulu?style=flat-square&color=6579BB) | ![Son commit](https://img.shields.io/github/last-commit/mertflx/taulu?style=flat-square&label=%20&color=6579BB) |
 
