@@ -28,9 +28,9 @@ A multiplayer game where you and your friends guess who shared each TikTok repos
 
 <br>
 
-<a href="https://github.com/mertflx/Vizor"><img src="gorseller/en/vizor.webp" alt="Vizör: select an area, mark it up, hide personal data and copy the text" width="100%"></a>
+<a href="https://github.com/mertflx/Vizor"><img src="gorseller/en/vizor.webp" alt="Vizor: select an area, mark it up, hide personal data and copy the text" width="100%"></a>
 
-### [Vizör](https://github.com/mertflx/Vizor)
+### [Vizor](https://github.com/mertflx/Vizor)
 
 A screenshot tool that captures across monitors, marks up, finds and hides personal data, and reads text. One small file.<br>
 <sub>Rust · Windows · Turkish UI</sub>
@@ -98,7 +98,7 @@ Turns the MacBook notch into a live island for music, notes, clipboard, timer, f
 | :--- | :--- | :--- |
 | [Novera](https://github.com/mertflx/novera-app) | ![Main language](https://img.shields.io/github/languages/top/mertflx/novera-app?style=flat-square&color=6579BB) | ![Last commit](https://img.shields.io/github/last-commit/mertflx/novera-app?style=flat-square&label=%20&color=6579BB) |
 | [Flox Island](https://github.com/mertflx/FloxIsland) | ![Main language](https://img.shields.io/github/languages/top/mertflx/FloxIsland?style=flat-square&color=6579BB) | ![Last commit](https://img.shields.io/github/last-commit/mertflx/FloxIsland?style=flat-square&label=%20&color=6579BB) |
-| [Vizör](https://github.com/mertflx/Vizor) | ![Main language](https://img.shields.io/github/languages/top/mertflx/Vizor?style=flat-square&color=6579BB) | ![Last commit](https://img.shields.io/github/last-commit/mertflx/Vizor?style=flat-square&label=%20&color=6579BB) |
+| [Vizor](https://github.com/mertflx/Vizor) | ![Main language](https://img.shields.io/github/languages/top/mertflx/Vizor?style=flat-square&color=6579BB) | ![Last commit](https://img.shields.io/github/last-commit/mertflx/Vizor?style=flat-square&label=%20&color=6579BB) |
 | [Wurge](https://github.com/mertflx/Wurge) | ![Main language](https://img.shields.io/github/languages/top/mertflx/Wurge?style=flat-square&color=6579BB) | ![Last commit](https://img.shields.io/github/last-commit/mertflx/Wurge?style=flat-square&label=%20&color=6579BB) |
 | [Taulu](https://github.com/mertflx/taulu) | ![Main language](https://img.shields.io/github/languages/top/mertflx/taulu?style=flat-square&color=6579BB) | ![Last commit](https://img.shields.io/github/last-commit/mertflx/taulu?style=flat-square&label=%20&color=6579BB) |
 
